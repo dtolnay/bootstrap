@@ -11,4 +11,5 @@ rustc_checksum[1.97.1]=622c2b429c53cbfdc0dd3a51d03554e91cd63ebec1912c1f5709640cd
 rustc_checksum[1.98.1]=dc9f8b917b32444d6c7ac43cc1b409013d3a9a633338bb60c14cdae1d15ee65a
 rustc_checksum[1.99.1]=db56bbc64db491ceda6b78a2811a6d121c639338906fd944f720289cbd02245c
 rustc_checksum[1.100.1]=67a6e519b177b5f62cb3685a200527fc0fc685df40a33ca2017f14bafd6bf710
+rustc_checksum[1.101.0]=83da4a5bfe2f4e7982e03cf7ba803006a6e7d288a1c7b6d8a98ebcb2eb5a0edf
 rustc_versions=($(printf "%s\n" "${!rustc_checksum[@]}" | sort -V))
